@@ -12,3 +12,19 @@ A Recruiter will need to login /register, then he can make a job posting for a c
 2) Categories of job Postings
 3) Reviews about Company/ Job Posting
 4) Student's Resume (visible only to recruiter)
+
+
+# Human Users
+1) Student
+2) Recruiter
+3) Company
+
+# Relationships
+$ User to User
+1) Student - One student can connect with many recruiters and view many companies
+
+2) Recruiter - A recruiter can see profiles of other recruiters working in his company and all students who have applied for a job in his company
+
+3) Company - A company can view only it's own recruiters
+
+$ User to Domain Objects
