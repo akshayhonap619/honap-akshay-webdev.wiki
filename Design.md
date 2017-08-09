@@ -2,6 +2,8 @@
 
 ![](http://imgur.com/eZUfH8F)
 
+# Link to Uml Diagram
+http://imgur.com/a/kodlL
 
 ## Users
 ### 1) Student User
